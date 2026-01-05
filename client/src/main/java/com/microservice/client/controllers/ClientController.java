@@ -9,6 +9,11 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
+/**
+ * REST Controller for Client microservice
+ * Exposes endpoints for client management operations
+ * @author CHAKRA Hossam
+ */
 @RestController
 @RequestMapping("api/client")
 public class ClientController {
@@ -17,8 +22,8 @@ public class ClientController {
     private ClientService service;
 
     /**
-     * Récupère tous les clients
-     * GET /api/client
+     * Retrieves all clients from the database
+     * @return List of all Client entities
      */
     @GetMapping
     public List<Client> findAll() {

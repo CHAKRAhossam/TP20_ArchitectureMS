@@ -1,18 +1,56 @@
-﻿# TP20 - Microservices Spring Cloud
+﻿# TP20 - Complete Spring Cloud Microservices
 
-## Description
-Architecture microservices complete
+## 📋 Description
 
-## Technologies
-Java, Spring Cloud, Eureka, Gateway
+Full-stack microservices architecture with service discovery, API gateway, and inter-service communication using Spring Cloud ecosystem.
 
-## Structure
-`$(System.Collections.Hashtable.struct)`
+## 🛠️ Technologies
 
-## Auteur
+| Technology | Purpose |
+|------------|--------|
+| Java 17+ | Programming Language |
+| Spring Boot 3.x | Microservice Framework |
+| Spring Cloud | Cloud Native Tools |
+| Eureka Server | Service Discovery |
+| Spring Cloud Gateway | API Gateway |
+| OpenFeign | REST Client |
+
+## 📁 Project Structure
+
+```
+TP20-Microservices/
+├── EurekaServer/          # Service registry
+├── gateway/               # API Gateway
+├── client/                # Client microservice
+│   ├── controllers/
+│   ├── entities/
+│   ├── services/
+│   └── repositories/
+├── service-voiture/       # Vehicle microservice
+│   ├── controllers/
+│   ├── entities/
+│   └── services/
+└── pom.xml
+```
+
+## 🚀 Getting Started
+
+```bash
+git clone https://github.com/CHAKRAhossam/TP20_ArchitectureMS.git
+cd TP20_ArchitectureMS
+
+# Start services in order
+cd EurekaServer && mvn spring-boot:run
+cd ../gateway && mvn spring-boot:run
+cd ../client && mvn spring-boot:run
+cd ../service-voiture && mvn spring-boot:run
+```
+
+## 👤 Author
+
 **CHAKRA Hossam**
 
-## Captures
+## 📸 Screenshots
 <img width="632" height="314" alt="image" src="https://github.com/user-attachments/assets/3baf19fc-17c5-401b-8f42-bb51d7607c88" />
 <img width="633" height="303" alt="image" src="https://github.com/user-attachments/assets/a2d06918-4ef0-4b0c-835a-e5da4eab22db" />
 <img width="196" height="166" alt="image" src="https://github.com/user-attachments/assets/7e817703-a93c-46c4-979d-793f0266492d" />

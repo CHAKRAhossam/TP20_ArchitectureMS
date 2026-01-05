@@ -10,6 +10,11 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
+/**
+ * REST Controller for Vehicle microservice
+ * Manages car inventory with client association
+ * @author CHAKRA Hossam
+ */
 @RestController
 @RequestMapping("api/car")
 public class CarController {
@@ -17,8 +22,8 @@ public class CarController {
     private CarService carService;
 
     /**
-     * Récupère toutes les voitures avec les détails des clients
-     * GET /api/car
+     * Fetches all vehicles with associated client details
+     * @return List of CarResponse DTOs
      */
     @GetMapping
     public List<CarResponse> findAll() {
